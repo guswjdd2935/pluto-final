@@ -1,0 +1,280 @@
+[
+  {
+    "id": "DEMO_7",
+    "name": "퇴장",
+    "source_first": 1,
+    "steps": [
+      {
+        "clip": "DEMO_7_001",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_7_002",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_7_003",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_7_004",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_7_005",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_7_006",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_7_007",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_7_008",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_7_009",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_7_010",
+        "count": 0
+      }
+    ]
+  },
+  {
+    "id": "DEMO_6",
+    "name": "입장",
+    "source_first": 1,
+    "steps": [
+      {
+        "clip": "DEMO_6_001",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_6_002",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_6_003",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_6_004",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_6_005",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_6_006",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_6_007",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_6_008",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_6_009",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_6_010",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "DEMO_1",
+    "name": "DEMO_1",
+    "source_first": 4,
+    "steps": [
+      {
+        "clip": "DEMO_1_004",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_1_005",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_1_006",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_1_007",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_1_008",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_1_009",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_1_010",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_1_011",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_1_012",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_1_013",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "DEMO_2",
+    "name": "DEMO_2",
+    "source_first": 9,
+    "steps": [
+      {
+        "clip": "DEMO_2_009",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_2_010",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_2_011",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_2_012",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_2_013",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_2_014",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_2_015",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_2_016",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_2_017",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_2_018",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_2_019",
+        "count": 0
+      }
+    ]
+  },
+  {
+    "id": "DEMO_5",
+    "name": "DEMO_5",
+    "source_first": 12,
+    "steps": [
+      {
+        "clip": "DEMO_5_012",
+        "count": 3
+      },
+      {
+        "clip": "DEMO_5_013",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_5_014",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_5_015",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_5_016",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_5_017",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_5_018",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_5_019",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_5_020",
+        "count": 0
+      }
+    ]
+  },
+  {
+    "id": "DEMO_3",
+    "name": "DEMO_3",
+    "source_first": 12,
+    "steps": [
+      {
+        "clip": "DEMO_3_012",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_3_013",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_3_014",
+        "count": 2
+      },
+      {
+        "clip": "DEMO_3_015",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_3_016",
+        "count": 1
+      },
+      {
+        "clip": "DEMO_3_017",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_3_018",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_3_019",
+        "count": 0
+      },
+      {
+        "clip": "DEMO_3_020",
+        "count": 0
+      }
+    ]
+  }
+]

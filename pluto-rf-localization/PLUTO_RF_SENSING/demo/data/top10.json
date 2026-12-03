@@ -1,0 +1,95 @@
+[
+  {
+    "version": "VER1",
+    "route": "DEMO_6",
+    "first": 1,
+    "last": 10,
+    "model": "Tiny CNN",
+    "gate": "on",
+    "method": "off"
+  },
+  {
+    "version": "VER1",
+    "route": "DEMO_2",
+    "first": 2,
+    "last": 11,
+    "model": "Tiny CNN",
+    "gate": "on",
+    "method": "one_step"
+  },
+  {
+    "version": "VER2",
+    "route": "DEMO_7",
+    "first": 1,
+    "last": 10,
+    "model": "Tiny CNN",
+    "gate": "off",
+    "method": "off"
+  },
+  {
+    "version": "VER1",
+    "route": "DEMO_5",
+    "first": 2,
+    "last": 11,
+    "model": "Tiny CNN",
+    "gate": "on",
+    "method": "neighbors"
+  },
+  {
+    "version": "VER2",
+    "route": "DEMO_6",
+    "first": 1,
+    "last": 10,
+    "model": "U-Net2D",
+    "gate": "on",
+    "method": "neighbors"
+  },
+  {
+    "version": "VER2",
+    "route": "DEMO_1",
+    "first": 4,
+    "last": 13,
+    "model": "Tiny CNN",
+    "gate": "on",
+    "method": "off"
+  },
+  {
+    "version": "VER2",
+    "route": "DEMO_2",
+    "first": 9,
+    "last": 19,
+    "model": "Tiny CNN",
+    "gate": "off",
+    "method": "off",
+    "manual_range": true
+  },
+  {
+    "version": "VER2",
+    "route": "DEMO_5",
+    "first": 12,
+    "last": 20,
+    "model": "Tiny CNN",
+    "gate": "on",
+    "method": "off",
+    "manual_range": true
+  },
+  {
+    "version": "VER2",
+    "route": "DEMO_3",
+    "first": 12,
+    "last": 20,
+    "model": "U-Net2D",
+    "gate": "off",
+    "method": "off",
+    "manual_range": true
+  },
+  {
+    "version": "VER1",
+    "route": "DEMO_1",
+    "first": 6,
+    "last": 15,
+    "model": "Tiny CNN",
+    "gate": "on",
+    "method": "neighbors"
+  }
+]

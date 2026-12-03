@@ -1,0 +1,16 @@
+pluto-rf-localization/pluto-plus-demo/demo-videos/DEMO1_ROOM2.mov filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/pluto-plus-demo/demo-videos/DEMO2_ROOM2.mov filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/pluto-plus-demo/demo-videos/DEMO3_ROOM2.mov filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/pluto-plus-demo/demo-videos/DEMO5_ROOM2.mov filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/pluto-plus-demo/demo-videos/DEMO6_ROOM2.mov filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/pluto-plus-demo/demo-videos/DEMO7_ROOM2.mov filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/demo/model/unet2d.pt filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/demo/recordings/PLUTO_DEMO1(4-13).avi filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/demo/recordings/PLUTO_DEMO2(9-19).avi filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/demo/recordings/PLUTO_DEMO3(12-20).avi filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/demo/recordings/PLUTO_DEMO5(2-11).avi filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/demo/recordings/PLUTO_DEMO6(1-10).avi filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/demo/recordings/PLUTO_DEMO7(1-10).avi filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/experiment/final_models/weights/mantis_tcn.pt filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/PLUTO_RF_SENSING/experiment/final_models/weights/unet2d.pt filter=lfs diff=lfs merge=lfs -text
+pluto-rf-localization/result/location_regression/random_forest.joblib filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,190 @@
+[
+  {
+    "id": "DEMO_6",
+    "name": "입장",
+    "source_first": 1,
+    "steps": [
+      {
+        "clip": "B00_001",
+        "count": 0
+      },
+      {
+        "clip": "B01_005",
+        "count": 1
+      },
+      {
+        "clip": "B01_006",
+        "count": 1
+      },
+      {
+        "clip": "B01_014",
+        "count": 1
+      },
+      {
+        "clip": "B01_003",
+        "count": 1
+      },
+      {
+        "clip": "B01_026",
+        "count": 1
+      },
+      {
+        "clip": "B02_034",
+        "count": 2
+      },
+      {
+        "clip": "B02_023",
+        "count": 2
+      },
+      {
+        "clip": "B03_023",
+        "count": 3
+      },
+      {
+        "clip": "B03_020",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "DEMO_2",
+    "name": "DEMO_2",
+    "source_first": 2,
+    "steps": [
+      {
+        "clip": "B00_005",
+        "count": 0
+      },
+      {
+        "clip": "B00_006",
+        "count": 0
+      },
+      {
+        "clip": "B01_011",
+        "count": 1
+      },
+      {
+        "clip": "B01_012",
+        "count": 1
+      },
+      {
+        "clip": "B02_011",
+        "count": 2
+      },
+      {
+        "clip": "B02_012",
+        "count": 2
+      },
+      {
+        "clip": "B02_013",
+        "count": 2
+      },
+      {
+        "clip": "B02_014",
+        "count": 2
+      },
+      {
+        "clip": "B02_015",
+        "count": 2
+      },
+      {
+        "clip": "B02_016",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "DEMO_5",
+    "name": "DEMO_5",
+    "source_first": 2,
+    "steps": [
+      {
+        "clip": "B00_022",
+        "count": 0
+      },
+      {
+        "clip": "B00_023",
+        "count": 0
+      },
+      {
+        "clip": "B01_029",
+        "count": 1
+      },
+      {
+        "clip": "B01_030",
+        "count": 1
+      },
+      {
+        "clip": "B02_037",
+        "count": 2
+      },
+      {
+        "clip": "B02_038",
+        "count": 2
+      },
+      {
+        "clip": "B02_039",
+        "count": 2
+      },
+      {
+        "clip": "B03_034",
+        "count": 3
+      },
+      {
+        "clip": "B03_035",
+        "count": 3
+      },
+      {
+        "clip": "B03_036",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "DEMO_1",
+    "name": "DEMO_1",
+    "source_first": 6,
+    "steps": [
+      {
+        "clip": "B02_005",
+        "count": 2
+      },
+      {
+        "clip": "B02_006",
+        "count": 2
+      },
+      {
+        "clip": "B02_007",
+        "count": 2
+      },
+      {
+        "clip": "B03_015",
+        "count": 3
+      },
+      {
+        "clip": "B03_016",
+        "count": 3
+      },
+      {
+        "clip": "B03_017",
+        "count": 3
+      },
+      {
+        "clip": "B03_018",
+        "count": 3
+      },
+      {
+        "clip": "B02_001",
+        "count": 2
+      },
+      {
+        "clip": "B02_002",
+        "count": 2
+      },
+      {
+        "clip": "B01_028",
+        "count": 1
+      }
+    ]
+  }
+]
